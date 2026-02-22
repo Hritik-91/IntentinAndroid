@@ -1,3 +1,7 @@
 <resources>
+<<<<<<< HEAD
     <string name="app_name">AlertDiagloue</string>
+=======
+    <string name="app_name">Implicit Intent</string>
+>>>>>>> 7b49b5ad58ef4e91e5f92030e9a5633196e516dd
 </resources>

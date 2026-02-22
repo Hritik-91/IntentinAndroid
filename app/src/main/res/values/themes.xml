@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
     <style name="Base.Theme.AlertDiagloue" parent="Theme.Material3.DayNight.NoActionBar">
@@ -6,4 +7,10 @@
     </style>
 
     <style name="Theme.AlertDiagloue" parent="Base.Theme.AlertDiagloue" />
+=======
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.ImplicitIntent" parent="android:Theme.Material.Light.NoActionBar" />
+>>>>>>> 7b49b5ad58ef4e91e5f92030e9a5633196e516dd
 </resources>
